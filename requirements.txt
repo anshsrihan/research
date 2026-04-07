@@ -1,0 +1,11 @@
+numpy
+pandas
+yfinance
+scikit-learn
+torch
+transformers
+matplotlib
+seaborn
+jupyter
+requests
+feedparser

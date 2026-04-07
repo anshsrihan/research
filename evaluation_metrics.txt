@@ -1,0 +1,11 @@
+
+    Evaluation Results:
+    -------------------
+    1. Main Model (Source-Weighted): Accuracy=0.9796, F1=0.9695
+    2. Baseline (Price-Only):        Accuracy=0.9796, F1=0.9695
+    3. Baseline (Equal-Weight):      Accuracy=0.9796,    F1=0.9695
+    
+
+Confusion Matrix (Main Model):
+[[48  0]
+ [ 1  0]]
